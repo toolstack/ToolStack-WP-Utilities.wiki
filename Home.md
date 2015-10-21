@@ -1,6 +1,6 @@
 # ToolStack WP Utilities
 
-Contributors: Greg Ross
+Contributors: Greg Ross  
 URI: http://toolstack.com  
 License: GPLv2  
 
